@@ -14,7 +14,6 @@
 # Modules
 import smbus
 import time
-import numpy as np
 
 bus = smbus.SMBus(1)
 
