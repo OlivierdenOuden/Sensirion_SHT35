@@ -38,8 +38,9 @@ t_data = data[0] << 8 | data[1]
 h_data = data[3] << 8 | data[4]
 
 # Convert counts to Temperature/Humidity
-Humidity = 100.0*np.float(h_data)/65535.0
-Temperature = -45.0 + 175.0*np.float(t_data)/65535.0
+Humidity = 100.0*float(h_data)/65535.0
+Temperature = -45.0 + 175.0*float(t_data)/65535.0
 
 # Print Temperature and Humdity
-print("Temp: %0.2f C  H: %0.2f % ") % (Temperature,Humidity)
+print(f"Temp: {round(Temperature, 2)}C  H: {round(Humidity, 2)}%")
+
